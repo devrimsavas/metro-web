@@ -1,0 +1,19 @@
+{
+  "name": "metro-web",
+  "version": "1.0.0",
+  "description": "Web metro-network visualizer — stations, lines, moving trains and live arrival times.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "tsx test/sim.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Metro Network</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="map"></canvas>
+    <aside id="panel">
+      <div class="clock">
+        <span id="time">06:00</span>
+        <span id="date">1 January 2025</span>
+        <span id="season">Winter</span>
+      </div>
+
+      <h2>Lines</h2>
+      <div id="legend"></div>
+
+      <h2 id="arrHead">Arrivals</h2>
+      <p id="arrHint" class="hint">Click a station on the map to see when the next trains arrive.</p>
+      <div id="arrivals"></div>
+
+      <h2>Trains</h2>
+      <div id="trainsStatus"></div>
+    </aside>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
